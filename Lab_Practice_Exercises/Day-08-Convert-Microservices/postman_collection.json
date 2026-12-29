@@ -1,0 +1,47 @@
+{
+  "info": {
+    "name": "Day-08 Microservices (Student 8081, Course 8082, Marks 8083)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "POST Student (8081)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"studentName\": \"Aarav Sharma\",\n  \"department\": \"CSE\",\n  \"email\": \"aarav@example.com\",\n  \"marks\": 88.5\n}" },
+        "url": "http://localhost:8081/students"
+      }
+    },
+    {
+      "name": "GET Students (8081)",
+      "request": { "method": "GET", "url": "http://localhost:8081/students" }
+    },
+    {
+      "name": "POST Course (8082)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"courseName\": \"Spring Cloud\",\n  \"credits\": 4\n}" },
+        "url": "http://localhost:8082/courses"
+      }
+    },
+    {
+      "name": "GET Courses (8082)",
+      "request": { "method": "GET", "url": "http://localhost:8082/courses" }
+    },
+    {
+      "name": "POST Marks (8083)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"studentId\": 1,\n  \"courseId\": 1,\n  \"score\": 93.5\n}" },
+        "url": "http://localhost:8083/marks"
+      }
+    },
+    {
+      "name": "GET Marks (8083)",
+      "request": { "method": "GET", "url": "http://localhost:8083/marks" }
+    }
+  ]
+}

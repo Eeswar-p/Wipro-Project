@@ -1,0 +1,36 @@
+{
+  "info": {
+    "name": "Day-03 Spring Data JPA Advanced",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET Students Page (Sorted by Name)",
+      "request": { "method": "GET", "url": "http://localhost:8080/students/page?page=0&size=2&sortBy=studentName&direction=asc" }
+    },
+    {
+      "name": "GET Students Sorted By Name",
+      "request": { "method": "GET", "url": "http://localhost:8080/students/sorted/name" }
+    },
+    {
+      "name": "GET Students Sorted By Marks",
+      "request": { "method": "GET", "url": "http://localhost:8080/students/sorted/marks" }
+    },
+    {
+      "name": "GET Students By Department (Paged)",
+      "request": { "method": "GET", "url": "http://localhost:8080/students/department/CSE?page=0&size=5" }
+    },
+    {
+      "name": "GET Students By Department (JPQL)",
+      "request": { "method": "GET", "url": "http://localhost:8080/students/jpql/department/CSE" }
+    },
+    {
+      "name": "GET Top Students (JPQL)",
+      "request": { "method": "GET", "url": "http://localhost:8080/students/jpql/top/90" }
+    },
+    {
+      "name": "GET Students By Course (JPQL)",
+      "request": { "method": "GET", "url": "http://localhost:8080/students/jpql/course/Spring%20Boot" }
+    }
+  ]
+}

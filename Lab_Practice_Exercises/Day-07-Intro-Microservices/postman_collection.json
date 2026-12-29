@@ -1,0 +1,12 @@
+{
+  "info": {
+    "name": "Day-07 Monolith Baseline",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    { "name": "GET All Students", "request": { "method": "GET", "url": "http://localhost:8080/students" } },
+    { "name": "GET All Courses", "request": { "method": "GET", "url": "http://localhost:8080/courses" } },
+    { "name": "GET All Marks", "request": { "method": "GET", "url": "http://localhost:8080/marks" } },
+    { "name": "GET All Departments", "request": { "method": "GET", "url": "http://localhost:8080/departments" } }
+  ]
+}

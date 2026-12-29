@@ -1,0 +1,17 @@
+<app-header></app-header>
+<main style="max-width: 800px; margin: 1.5rem auto; padding: 1rem; font-family: system-ui, sans-serif;">
+  <h2>Day 29: Angular Lifecycle Hooks</h2>
+  <button type="button" (click)="increment()" style="padding: 0.5rem 1rem; margin-bottom: 1rem;">
+    Trigger Change (Count: {{ counter() }})
+  </button>
+  <div style="background: #f3f4f6; padding: 1rem; border-radius: 6px;">
+    <strong>Lifecycle Console Logs:</strong>
+    <ul>
+      @for (log of logs(); track $index) {
+        <li><code>{{ log }}</code></li>
+      }
+    </ul>
+  </div>
+  <router-outlet></router-outlet>
+</main>
+<app-footer></app-footer>

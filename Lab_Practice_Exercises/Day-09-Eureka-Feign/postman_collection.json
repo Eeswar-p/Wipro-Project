@@ -1,0 +1,13 @@
+{
+  "info": {
+    "name": "Day-09 Eureka & OpenFeign",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    { "name": "Eureka - Registered Apps", "request": { "method": "GET", "url": "http://localhost:8761/eureka/apps" } },
+    { "name": "Student Service - GET Students", "request": { "method": "GET", "url": "http://localhost:8081/students" } },
+    { "name": "Course Service - GET Courses", "request": { "method": "GET", "url": "http://localhost:8082/courses" } },
+    { "name": "Marks Service - GET Marks", "request": { "method": "GET", "url": "http://localhost:8083/marks" } },
+    { "name": "Marks Service - GET Student Marks Details (Feign)", "request": { "method": "GET", "url": "http://localhost:8083/marks/student/1/details" } }
+  ]
+}

@@ -1,0 +1,11 @@
+> day-24-typescript@1.0.0 build
+> tsc
+
+Course: Wipro TalentNext Full-Stack | Days: 33 | Active: true
+Departments: CSE, ECE, IT, MECH
+
+=== Student Records ===
+#101 Aarav Sharma (CSE) - 88.5% [A / Pass]
+#102 Priya Nair (ECE) - 93% [A+ / Pass]
+#103 Rohan Verma (IT) - 72% [B / Pass]
+#201 Sneha Iyer (CSE) - 95.5% [A+ / Pass] | Thesis: Distributed Microservices

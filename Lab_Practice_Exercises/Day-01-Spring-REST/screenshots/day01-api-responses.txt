@@ -1,0 +1,50 @@
+﻿=== GET /students ===
+{
+    "value":  [
+                  {
+                      "studentId":  1,
+                      "studentName":  "Aarav Sharma",
+                      "department":  "CSE",
+                      "email":  "aarav.sharma@example.com",
+                      "marks":  88.5
+                  },
+                  {
+                      "studentId":  2,
+                      "studentName":  "Priya Nair",
+                      "department":  "ECE",
+                      "email":  "priya.nair@example.com",
+                      "marks":  91.0
+                  }
+              ],
+    "Count":  2
+}
+
+=== POST /students ===
+{
+    "studentId":  3,
+    "studentName":  "Rohan Verma",
+    "department":  "IT",
+    "email":  "rohan.verma@example.com",
+    "marks":  94.5
+}
+
+=== GET /students/3 ===
+{
+    "studentId":  3,
+    "studentName":  "Rohan Verma",
+    "department":  "IT",
+    "email":  "rohan.verma@example.com",
+    "marks":  94.5
+}
+
+=== PUT /students/3 ===
+{
+    "studentId":  3,
+    "studentName":  "Rohan Verma",
+    "department":  "CSE",
+    "email":  "rohan.verma@example.com",
+    "marks":  96.0
+}
+
+=== DELETE /students/3 ===
+Deleted student 3 (200/204 OK)

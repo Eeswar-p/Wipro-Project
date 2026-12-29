@@ -1,0 +1,3 @@
+﻿=== GET /students/999 (StudentNotFoundException) ===
+
+=== POST /students (Invalid payload - Validation) ===

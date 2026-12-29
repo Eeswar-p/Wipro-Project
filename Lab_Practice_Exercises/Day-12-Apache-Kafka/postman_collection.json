@@ -1,0 +1,21 @@
+{
+  "info": {
+    "name": "Day-12 Apache Kafka Event-Driven",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Student Service - POST Create Student (Publishes Kafka Event)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"studentName\": \"Kafka Student\",\n  \"department\": \"CSE\",\n  \"email\": \"kafka.student@example.com\",\n  \"marks\": 91.0\n}"
+        },
+        "url": "http://localhost:8081/students"
+      }
+    },
+    { "name": "Marks Service - GET Marks (Verify Consumer)", "request": { "method": "GET", "url": "http://localhost:8083/marks" } }
+  ]
+}

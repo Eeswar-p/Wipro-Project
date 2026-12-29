@@ -1,0 +1,46 @@
+{
+  "info": {
+    "name": "Day-06 OpenAPI & Swagger - Student Management",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET OpenAPI JSON Docs",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/v3/api-docs"
+      }
+    },
+    {
+      "name": "GET All Students",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/students"
+      }
+    },
+    {
+      "name": "GET Student By ID",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/students/1"
+      }
+    },
+    {
+      "name": "POST Create Student",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"studentName\": \"Ananya Rao\",\n  \"department\": \"CSE\",\n  \"email\": \"ananya.rao@example.com\",\n  \"marks\": 92.0\n}"
+        },
+        "url": "http://localhost:8080/students"
+      }
+    }
+  ]
+}

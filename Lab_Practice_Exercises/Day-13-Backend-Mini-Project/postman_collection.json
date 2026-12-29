@@ -1,0 +1,55 @@
+{
+  "info": {
+    "name": "Day-13 Backend Mini Project (Student Management Microservices)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Create Student via Gateway",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"studentName\": \"Aarav Sharma\",\n  \"department\": \"CSE\",\n  \"email\": \"aarav@example.com\",\n  \"marks\": 88.5\n}" },
+        "url": "http://localhost:8080/api/students"
+      }
+    },
+    {
+      "name": "2. List Students via Gateway",
+      "request": { "method": "GET", "url": "http://localhost:8080/api/students" }
+    },
+    {
+      "name": "3. Create Course via Gateway",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"courseName\": \"Spring Cloud\",\n  \"credits\": 4\n}" },
+        "url": "http://localhost:8080/api/courses"
+      }
+    },
+    {
+      "name": "4. Student + Course (Circuit Breaker)",
+      "request": { "method": "GET", "url": "http://localhost:8080/api/students/1/course/1" }
+    },
+    {
+      "name": "5. Save Marks via Gateway",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"studentId\": 1,\n  \"courseId\": 1,\n  \"score\": 93.5\n}" },
+        "url": "http://localhost:8080/api/marks"
+      }
+    },
+    {
+      "name": "6. Marks Details (OpenFeign Aggregation)",
+      "request": { "method": "GET", "url": "http://localhost:8080/api/marks/student/1/details" }
+    },
+    {
+      "name": "7. Kafka Events Received by Marks Service",
+      "request": { "method": "GET", "url": "http://localhost:8080/api/marks/events" }
+    },
+    {
+      "name": "8. Circuit Breaker State",
+      "request": { "method": "GET", "url": "http://localhost:8080/api/students/circuit-breaker/state" }
+    }
+  ]
+}

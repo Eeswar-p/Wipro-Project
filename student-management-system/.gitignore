@@ -1,0 +1,29 @@
+# Maven / Java
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.log
+*.class
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Local Runner State
+.run/
+.logs/
+

@@ -1,0 +1,46 @@
+{
+  "info": {
+    "name": "Day-10 Spring Cloud API Gateway",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Gateway - GET Students (/api/students)",
+      "request": { "method": "GET", "url": "http://localhost:8080/api/students" }
+    },
+    {
+      "name": "Gateway - POST Student (/api/students)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"studentName\": \"Aarav Sharma\",\n  \"department\": \"CSE\",\n  \"email\": \"aarav@example.com\",\n  \"marks\": 88.5\n}" },
+        "url": "http://localhost:8080/api/students"
+      }
+    },
+    {
+      "name": "Gateway - GET Courses (/api/courses)",
+      "request": { "method": "GET", "url": "http://localhost:8080/api/courses" }
+    },
+    {
+      "name": "Gateway - POST Course (/api/courses)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"courseName\": \"Spring Cloud Gateway\",\n  \"credits\": 4\n}" },
+        "url": "http://localhost:8080/api/courses"
+      }
+    },
+    {
+      "name": "Gateway - GET Marks (/api/marks)",
+      "request": { "method": "GET", "url": "http://localhost:8080/api/marks" }
+    },
+    {
+      "name": "Gateway - GET Marks Details (/api/marks/student/1/details)",
+      "request": { "method": "GET", "url": "http://localhost:8080/api/marks/student/1/details" }
+    },
+    {
+      "name": "Direct - GET Students (Port 8081)",
+      "request": { "method": "GET", "url": "http://localhost:8081/students" }
+    }
+  ]
+}

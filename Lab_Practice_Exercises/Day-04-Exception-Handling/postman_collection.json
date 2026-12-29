@@ -1,0 +1,52 @@
+{
+  "info": {
+    "name": "Day-04 Exception Handling & Validation",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "POST Valid Student (201)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"studentName\": \"Aarav Sharma\",\n  \"department\": \"CSE\",\n  \"email\": \"aarav.sharma@example.com\",\n  \"marks\": 88.5\n}"
+        },
+        "url": "http://localhost:8080/students"
+      }
+    },
+    {
+      "name": "POST Invalid Student - Bean Validation (400)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"studentName\": \"\",\n  \"department\": \"CSE\",\n  \"email\": \"bad-email\",\n  \"marks\": 150\n}"
+        },
+        "url": "http://localhost:8080/students"
+      }
+    },
+    {
+      "name": "POST Duplicate Email (409)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"studentName\": \"Duplicate User\",\n  \"department\": \"IT\",\n  \"email\": \"aarav.sharma@example.com\",\n  \"marks\": 75\n}"
+        },
+        "url": "http://localhost:8080/students"
+      }
+    },
+    {
+      "name": "GET Missing Student (404)",
+      "request": { "method": "GET", "url": "http://localhost:8080/students/999" }
+    },
+    {
+      "name": "PATCH Invalid Marks (400)",
+      "request": { "method": "PATCH", "url": "http://localhost:8080/students/1/marks?marks=120" }
+    }
+  ]
+}

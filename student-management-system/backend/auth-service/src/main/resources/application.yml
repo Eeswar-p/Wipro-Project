@@ -1,0 +1,44 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: auth-service
+  datasource:
+    url: jdbc:mysql://${MYSQL_HOST:localhost}:${MYSQL_PORT:3306}/sms_auth_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: ${MYSQL_USER:root}
+    password: ${MYSQL_PASSWORD:rootpassword}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+
+jwt:
+  public-key-path: ${JWT_PUBLIC_KEY_PATH:file:./infra/keys/public.pem}
+  private-key-path: ${JWT_PRIVATE_KEY_PATH:file:./infra/keys/private.pem}
+  access-token-ttl-seconds: 900
+  refresh-token-ttl-days: 7
+
+app:
+  gateway-url: ${API_GATEWAY_URL:http://localhost:8080}
+  cookie:
+    secure: ${COOKIE_SECURE:false}
+  admin-seed:
+    enabled: ${ADMIN_SEED_ENABLED:false}
+    email: ${ADMIN_SEED_EMAIL:}
+    password: ${ADMIN_SEED_PASSWORD:}
+
+eureka:
+  instance:
+    prefer-ip-address: true
+  client:
+    service-url:
+      defaultZone: ${EUREKA_URL:http://localhost:8761/eureka/}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

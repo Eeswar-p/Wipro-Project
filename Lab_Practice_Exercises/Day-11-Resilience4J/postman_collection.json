@@ -1,0 +1,11 @@
+{
+  "info": {
+    "name": "Day-11 Resilience4J Circuit Breaker",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    { "name": "Marks Service - GET Details (Circuit Breaker)", "request": { "method": "GET", "url": "http://localhost:8083/marks/student/1/details" } },
+    { "name": "Actuator - Circuit Breakers State", "request": { "method": "GET", "url": "http://localhost:8083/actuator/circuitbreakers" } },
+    { "name": "Actuator - Health", "request": { "method": "GET", "url": "http://localhost:8083/actuator/health" } }
+  ]
+}
